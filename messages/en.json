@@ -1,0 +1,205 @@
+{
+  "common": {
+    "appName": "BgRemove",
+    "tagline": "AI-Powered Background Removal",
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "signOut": "Sign Out",
+    "dashboard": "Dashboard",
+    "pricing": "Pricing",
+    "blog": "Blog",
+    "billing": "Billing",
+    "usage": "Usage History",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Try Again",
+    "getStarted": "Get Started",
+    "learnMore": "Learn More",
+    "backToHome": "Back to Home"
+  },
+  "home": {
+    "hero": {
+      "title": "Remove Image Backgrounds in Seconds",
+      "subtitle": "AI-powered background removal with stunning accuracy. No design skills needed.",
+      "cta": "Get Started Free",
+      "secondaryCta": "See Pricing"
+    },
+    "features": {
+      "title": "Why Choose BgRemove?",
+      "subtitle": "Professional-grade background removal powered by cutting-edge AI",
+      "speed": {
+        "title": "Lightning Fast",
+        "description": "Process images in seconds with client-side AI. No waiting for server uploads."
+      },
+      "quality": {
+        "title": "Pixel Perfect",
+        "description": "AI that understands edges, hair, and complex subjects for clean results."
+      },
+      "privacy": {
+        "title": "Privacy First",
+        "description": "Images processed in your browser. Your photos never leave your device."
+      },
+      "formats": {
+        "title": "Multiple Formats",
+        "description": "Support for JPEG, PNG, and WebP. Download results as transparent PNG."
+      },
+      "batch": {
+        "title": "Batch Processing",
+        "description": "Process multiple images at once with our Business plan."
+      },
+      "api": {
+        "title": "API Access",
+        "description": "Integrate background removal into your own apps with our API."
+      }
+    },
+    "testimonials": {
+      "title": "Loved by Thousands",
+      "subtitle": "See what our users have to say",
+      "items": [
+        {
+          "quote": "BgRemove saves me hours every week. The quality is incredible for product photos.",
+          "author": "Sarah Chen",
+          "role": "E-commerce Owner"
+        },
+        {
+          "quote": "The fastest background removal tool I've ever used. And it works right in the browser!",
+          "author": "Marcus Rodriguez",
+          "role": "Graphic Designer"
+        },
+        {
+          "quote": "We switched our entire team to BgRemove. The batch processing is a game-changer.",
+          "author": "Emily Watson",
+          "role": "Marketing Director"
+        }
+      ]
+    },
+    "cta": {
+      "title": "Ready to Remove Backgrounds?",
+      "subtitle": "Start with 5 free credits. No credit card required.",
+      "button": "Start Free Today"
+    }
+  },
+  "pricing": {
+    "title": "Simple, Transparent Pricing",
+    "subtitle": "Start free. Upgrade when you need more.",
+    "monthly": "/month",
+    "credits": "credits/month",
+    "unlimited": "Unlimited",
+    "currentPlan": "Current Plan",
+    "upgrade": "Upgrade",
+    "getStarted": "Get Started",
+    "popular": "Most Popular",
+    "free": {
+      "name": "Free",
+      "description": "Perfect for trying it out"
+    },
+    "pro": {
+      "name": "Pro",
+      "description": "For regular users and creators"
+    },
+    "business": {
+      "name": "Business",
+      "description": "For professionals and teams"
+    },
+    "features": {
+      "basicRemoval": "Basic background removal",
+      "hdRemoval": "HD background removal",
+      "watermark": "Watermarked results",
+      "noWatermark": "No watermark",
+      "standardQuality": "Standard quality output",
+      "priorityProcessing": "Priority processing",
+      "pngDownload": "PNG with transparency",
+      "batchProcessing": "Batch processing",
+      "apiAccess": "API access",
+      "prioritySupport": "Priority support"
+    }
+  },
+  "dashboard": {
+    "title": "Remove Background",
+    "upload": {
+      "title": "Drop your image here",
+      "subtitle": "or click to browse",
+      "formats": "Supports JPEG, PNG, WebP up to 10MB"
+    },
+    "processing": "Processing your image...",
+    "modelLoading": "Loading AI model...",
+    "complete": "Background removed successfully!",
+    "download": "Download Result",
+    "downloadPng": "Download PNG",
+    "tryAnother": "Try Another Image",
+    "credits": {
+      "remaining": "{count} credits remaining",
+      "none": "No credits remaining",
+      "upgrade": "Upgrade for more credits",
+      "unlimited": "Unlimited credits"
+    }
+  },
+  "billing": {
+    "title": "Billing & Subscription",
+    "currentPlan": "Current Plan",
+    "nextBilling": "Next billing date",
+    "manageSub": "Manage Subscription",
+    "cancelSub": "Cancel Subscription",
+    "changePlan": "Change Plan",
+    "noPlan": "You are currently on the Free plan",
+    "upgradePrompt": "Upgrade to unlock more features and credits"
+  },
+  "usage": {
+    "title": "Usage History",
+    "date": "Date",
+    "action": "Action",
+    "credits": "Credits Used",
+    "noUsage": "No usage history yet",
+    "actions": {
+      "bg_removal": "Background Removal",
+      "download": "Download"
+    }
+  },
+  "auth": {
+    "signInTitle": "Sign in to your account",
+    "signUpTitle": "Create your account",
+    "email": "Email address",
+    "password": "Password",
+    "name": "Full name",
+    "continueWithGoogle": "Continue with Google",
+    "orContinueWith": "Or continue with email",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "forgotPassword": "Forgot your password?"
+  },
+  "consent": {
+    "message": "We use cookies to improve your experience and analyze site traffic.",
+    "accept": "Accept",
+    "reject": "Reject",
+    "learnMore": "Learn More"
+  },
+  "errors": {
+    "notFound": "Page not found",
+    "notFoundDescription": "The page you're looking for doesn't exist or has been moved.",
+    "generic": "Something went wrong",
+    "genericDescription": "An unexpected error occurred. Please try again.",
+    "unauthorized": "Please sign in to continue",
+    "noCredits": "You've run out of credits. Upgrade your plan for more.",
+    "fileTooLarge": "File is too large. Maximum size is 10MB.",
+    "invalidFileType": "Invalid file type. Please upload JPEG, PNG, or WebP.",
+    "processingFailed": "Background removal failed. Please try again.",
+    "rateLimited": "Too many requests. Please wait a moment."
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Tips, tutorials, and insights about image editing and AI",
+    "readMore": "Read more",
+    "backToBlog": "Back to Blog",
+    "publishedOn": "Published on"
+  },
+  "footer": {
+    "product": "Product",
+    "company": "Company",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "about": "About",
+    "contact": "Contact",
+    "copyright": "All rights reserved."
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "common": {
+    "appName": "BgRemove",
+    "tagline": "Remocao de Fundo por IA",
+    "signIn": "Entrar",
+    "signUp": "Cadastrar",
+    "signOut": "Sair",
+    "dashboard": "Painel",
+    "pricing": "Precos",
+    "blog": "Blog",
+    "billing": "Cobranca",
+    "usage": "Historico de Uso",
+    "loading": "Carregando...",
+    "error": "Algo deu errado",
+    "retry": "Tentar Novamente",
+    "getStarted": "Comecar",
+    "learnMore": "Saiba Mais",
+    "backToHome": "Voltar ao Inicio"
+  },
+  "home": {
+    "hero": {
+      "title": "Remova Fundos de Imagens em Segundos",
+      "subtitle": "Remocao de fundo com IA e precisao impressionante. Sem habilidades de design necessarias.",
+      "cta": "Comecar Gratuitamente",
+      "secondaryCta": "Ver Precos"
+    },
+    "features": {
+      "title": "Por que Escolher BgRemove?",
+      "subtitle": "Remocao de fundo profissional com IA de ultima geracao",
+      "speed": { "title": "Ultra Rapido", "description": "Processe imagens em segundos com IA no lado do cliente." },
+      "quality": { "title": "Pixel Perfeito", "description": "IA que entende bordas, cabelos e sujeitos complexos para resultados limpos." },
+      "privacy": { "title": "Privacidade em Primeiro", "description": "Imagens processadas no seu navegador. Suas fotos nunca saem do seu dispositivo." },
+      "formats": { "title": "Multiplos Formatos", "description": "Suporte para JPEG, PNG e WebP. Baixe como PNG transparente." },
+      "batch": { "title": "Processamento em Lote", "description": "Processe multiplas imagens de uma vez com nosso plano Business." },
+      "api": { "title": "Acesso API", "description": "Integre a remocao de fundo nos seus proprios apps." }
+    },
+    "testimonials": {
+      "title": "Amado por Milhares",
+      "subtitle": "O que nossos usuarios dizem",
+      "items": [
+        { "quote": "BgRemove me poupa horas toda semana. A qualidade e incrivel para fotos de produtos.", "author": "Sarah Chen", "role": "Dona de E-commerce" },
+        { "quote": "A ferramenta de remocao de fundo mais rapida que ja usei. E funciona direto no navegador!", "author": "Marcus Rodriguez", "role": "Designer Grafico" },
+        { "quote": "Migramos toda a equipe para o BgRemove. O processamento em lote e revolucionario.", "author": "Emily Watson", "role": "Diretora de Marketing" }
+      ]
+    },
+    "cta": { "title": "Pronto para Remover Fundos?", "subtitle": "Comece com 5 creditos gratuitos. Sem cartao de credito.", "button": "Comecar Gratuitamente Hoje" }
+  },
+  "pricing": {
+    "title": "Precos Simples e Transparentes",
+    "subtitle": "Comece gratis. Faca upgrade quando precisar de mais.",
+    "monthly": "/mes",
+    "credits": "creditos/mes",
+    "unlimited": "Ilimitado",
+    "currentPlan": "Plano Atual",
+    "upgrade": "Fazer Upgrade",
+    "getStarted": "Comecar",
+    "popular": "Mais Popular",
+    "free": { "name": "Gratuito", "description": "Perfeito para experimentar" },
+    "pro": { "name": "Pro", "description": "Para usuarios regulares e criadores" },
+    "business": { "name": "Business", "description": "Para profissionais e equipes" },
+    "features": {
+      "basicRemoval": "Remocao basica de fundo",
+      "hdRemoval": "Remocao de fundo HD",
+      "watermark": "Resultados com marca d'agua",
+      "noWatermark": "Sem marca d'agua",
+      "standardQuality": "Qualidade padrao",
+      "priorityProcessing": "Processamento prioritario",
+      "pngDownload": "PNG com transparencia",
+      "batchProcessing": "Processamento em lote",
+      "apiAccess": "Acesso API",
+      "prioritySupport": "Suporte prioritario"
+    }
+  },
+  "dashboard": {
+    "title": "Remover Fundo",
+    "upload": { "title": "Solte sua imagem aqui", "subtitle": "ou clique para procurar", "formats": "Suporta JPEG, PNG, WebP ate 10MB" },
+    "processing": "Processando sua imagem...",
+    "modelLoading": "Carregando modelo de IA...",
+    "complete": "Fundo removido com sucesso!",
+    "download": "Baixar Resultado",
+    "downloadPng": "Baixar PNG",
+    "tryAnother": "Tentar Outra Imagem",
+    "credits": { "remaining": "{count} creditos restantes", "none": "Sem creditos restantes", "upgrade": "Faca upgrade para mais creditos", "unlimited": "Creditos ilimitados" }
+  },
+  "billing": {
+    "title": "Cobranca e Assinatura",
+    "currentPlan": "Plano Atual",
+    "nextBilling": "Proxima data de cobranca",
+    "manageSub": "Gerenciar Assinatura",
+    "cancelSub": "Cancelar Assinatura",
+    "changePlan": "Mudar Plano",
+    "noPlan": "Voce esta no plano Gratuito",
+    "upgradePrompt": "Faca upgrade para desbloquear mais recursos e creditos"
+  },
+  "usage": {
+    "title": "Historico de Uso",
+    "date": "Data",
+    "action": "Acao",
+    "credits": "Creditos Usados",
+    "noUsage": "Sem historico de uso ainda",
+    "actions": { "bg_removal": "Remocao de Fundo", "download": "Download" }
+  },
+  "auth": {
+    "signInTitle": "Entrar na sua conta",
+    "signUpTitle": "Criar sua conta",
+    "email": "Endereco de e-mail",
+    "password": "Senha",
+    "name": "Nome completo",
+    "continueWithGoogle": "Continuar com Google",
+    "orContinueWith": "Ou continuar com e-mail",
+    "noAccount": "Nao tem conta?",
+    "hasAccount": "Ja tem conta?",
+    "forgotPassword": "Esqueceu sua senha?"
+  },
+  "consent": { "message": "Usamos cookies para melhorar sua experiencia e analisar o trafego do site.", "accept": "Aceitar", "reject": "Rejeitar", "learnMore": "Saiba Mais" },
+  "errors": {
+    "notFound": "Pagina nao encontrada",
+    "notFoundDescription": "A pagina que voce procura nao existe ou foi movida.",
+    "generic": "Algo deu errado",
+    "genericDescription": "Ocorreu um erro inesperado. Por favor tente novamente.",
+    "unauthorized": "Por favor entre para continuar",
+    "noCredits": "Voce ficou sem creditos. Faca upgrade do seu plano.",
+    "fileTooLarge": "Arquivo muito grande. Tamanho maximo e 10MB.",
+    "invalidFileType": "Tipo de arquivo invalido. Por favor envie JPEG, PNG ou WebP.",
+    "processingFailed": "Remocao de fundo falhou. Por favor tente novamente.",
+    "rateLimited": "Muitas requisicoes. Por favor aguarde um momento."
+  },
+  "blog": { "title": "Blog", "subtitle": "Dicas, tutoriais e insights sobre edicao de imagens e IA", "readMore": "Ler mais", "backToBlog": "Voltar ao Blog", "publishedOn": "Publicado em" },
+  "footer": { "product": "Produto", "company": "Empresa", "legal": "Legal", "privacy": "Politica de Privacidade", "terms": "Termos de Servico", "about": "Sobre", "contact": "Contato", "copyright": "Todos os direitos reservados." }
+}

@@ -1,0 +1,130 @@
+{
+  "common": {
+    "appName": "BgRemove",
+    "tagline": "AI智能背景去除",
+    "signIn": "登录",
+    "signUp": "注册",
+    "signOut": "退出",
+    "dashboard": "控制台",
+    "pricing": "价格",
+    "blog": "博客",
+    "billing": "账单",
+    "usage": "使用记录",
+    "loading": "加载中...",
+    "error": "出现错误",
+    "retry": "重试",
+    "getStarted": "开始使用",
+    "learnMore": "了解更多",
+    "backToHome": "返回首页"
+  },
+  "home": {
+    "hero": {
+      "title": "秒速去除图片背景",
+      "subtitle": "AI智能背景去除，精准高效。无需设计技能。",
+      "cta": "免费开始",
+      "secondaryCta": "查看价格"
+    },
+    "features": {
+      "title": "为什么选择BgRemove？",
+      "subtitle": "最先进AI驱动的专业背景去除",
+      "speed": { "title": "极速处理", "description": "客户端AI几秒完成处理，无需等待上传。" },
+      "quality": { "title": "像素级精准", "description": "AI能理解边缘、发丝和复杂主体，效果干净利落。" },
+      "privacy": { "title": "隐私优先", "description": "图片在浏览器中处理，照片永不离开您的设备。" },
+      "formats": { "title": "多格式支持", "description": "支持JPEG、PNG、WebP，下载透明PNG。" },
+      "batch": { "title": "批量处理", "description": "Business套餐支持批量处理多张图片。" },
+      "api": { "title": "API接入", "description": "将背景去除功能集成到您自己的应用中。" }
+    },
+    "testimonials": {
+      "title": "数千用户的选择",
+      "subtitle": "听听用户怎么说",
+      "items": [
+        { "quote": "BgRemove每周为我节省好几个小时。产品图片质量令人惊叹。", "author": "Sarah Chen", "role": "电商店主" },
+        { "quote": "我用过最快的背景去除工具，而且直接在浏览器中运行！", "author": "Marcus Rodriguez", "role": "平面设计师" },
+        { "quote": "我们整个团队都换用BgRemove了，批量处理功能真是革命性的。", "author": "Emily Watson", "role": "营销总监" }
+      ]
+    },
+    "cta": { "title": "准备好去除背景了吗？", "subtitle": "从5个免费点数开始，无需信用卡。", "button": "立即免费开始" }
+  },
+  "pricing": {
+    "title": "简单透明的价格",
+    "subtitle": "免费起步，按需升级。",
+    "monthly": "/月",
+    "credits": "次/月",
+    "unlimited": "无限次",
+    "currentPlan": "当前套餐",
+    "upgrade": "升级",
+    "getStarted": "开始使用",
+    "popular": "最受欢迎",
+    "free": { "name": "免费版", "description": "适合体验试用" },
+    "pro": { "name": "专业版", "description": "适合常规用户和创作者" },
+    "business": { "name": "商业版", "description": "适合专业人士和团队" },
+    "features": {
+      "basicRemoval": "基础背景去除",
+      "hdRemoval": "高清背景去除",
+      "watermark": "带水印结果",
+      "noWatermark": "无水印",
+      "standardQuality": "标准质量",
+      "priorityProcessing": "优先处理",
+      "pngDownload": "透明PNG下载",
+      "batchProcessing": "批量处理",
+      "apiAccess": "API访问",
+      "prioritySupport": "优先支持"
+    }
+  },
+  "dashboard": {
+    "title": "去除背景",
+    "upload": { "title": "拖拽图片到此处", "subtitle": "或点击选择文件", "formats": "支持JPEG、PNG、WebP，最大10MB" },
+    "processing": "正在处理图片...",
+    "modelLoading": "正在加载AI模型...",
+    "complete": "背景去除成功！",
+    "download": "下载结果",
+    "downloadPng": "下载PNG",
+    "tryAnother": "处理另一张",
+    "credits": { "remaining": "剩余{count}次", "none": "点数用完", "upgrade": "升级获取更多点数", "unlimited": "无限次数" }
+  },
+  "billing": {
+    "title": "账单与订阅",
+    "currentPlan": "当前套餐",
+    "nextBilling": "下次账单日期",
+    "manageSub": "管理订阅",
+    "cancelSub": "取消订阅",
+    "changePlan": "更换套餐",
+    "noPlan": "您当前使用免费套餐",
+    "upgradePrompt": "升级以解锁更多功能和点数"
+  },
+  "usage": {
+    "title": "使用记录",
+    "date": "日期",
+    "action": "操作",
+    "credits": "消耗点数",
+    "noUsage": "暂无使用记录",
+    "actions": { "bg_removal": "背景去除", "download": "下载" }
+  },
+  "auth": {
+    "signInTitle": "登录您的账户",
+    "signUpTitle": "创建账户",
+    "email": "邮箱地址",
+    "password": "密码",
+    "name": "全名",
+    "continueWithGoogle": "使用Google继续",
+    "orContinueWith": "或使用邮箱继续",
+    "noAccount": "没有账户？",
+    "hasAccount": "已有账户？",
+    "forgotPassword": "忘记密码？"
+  },
+  "consent": { "message": "我们使用Cookie来改善您的体验并分析网站流量。", "accept": "接受", "reject": "拒绝", "learnMore": "了解更多" },
+  "errors": {
+    "notFound": "页面未找到",
+    "notFoundDescription": "您访问的页面不存在或已被移动。",
+    "generic": "出现错误",
+    "genericDescription": "发生意外错误，请重试。",
+    "unauthorized": "请登录后继续",
+    "noCredits": "点数不足，请升级套餐。",
+    "fileTooLarge": "文件太大，最大支持10MB。",
+    "invalidFileType": "文件类型无效，请上传JPEG、PNG或WebP。",
+    "processingFailed": "背景去除失败，请重试。",
+    "rateLimited": "请求过于频繁，请稍后再试。"
+  },
+  "blog": { "title": "博客", "subtitle": "图像编辑和AI相关技巧、教程和见解", "readMore": "阅读更多", "backToBlog": "返回博客", "publishedOn": "发布于" },
+  "footer": { "product": "产品", "company": "公司", "legal": "法律", "privacy": "隐私政策", "terms": "服务条款", "about": "关于我们", "contact": "联系我们", "copyright": "版权所有。" }
+}

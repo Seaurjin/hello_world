@@ -1,0 +1,130 @@
+{
+  "common": {
+    "appName": "BgRemove",
+    "tagline": "Suppression d'Arriere-Plan par IA",
+    "signIn": "Se Connecter",
+    "signUp": "S'inscrire",
+    "signOut": "Se Deconnecter",
+    "dashboard": "Tableau de Bord",
+    "pricing": "Tarifs",
+    "blog": "Blog",
+    "billing": "Facturation",
+    "usage": "Historique d'Utilisation",
+    "loading": "Chargement...",
+    "error": "Une erreur s'est produite",
+    "retry": "Reessayer",
+    "getStarted": "Commencer",
+    "learnMore": "En Savoir Plus",
+    "backToHome": "Retour a l'Accueil"
+  },
+  "home": {
+    "hero": {
+      "title": "Supprimez les Arriere-Plans en Quelques Secondes",
+      "subtitle": "Suppression d'arriere-plan par IA avec une precision impressionnante. Aucune competence en design requise.",
+      "cta": "Commencer Gratuitement",
+      "secondaryCta": "Voir les Tarifs"
+    },
+    "features": {
+      "title": "Pourquoi Choisir BgRemove?",
+      "subtitle": "Suppression d'arriere-plan professionnelle alimentee par une IA de pointe",
+      "speed": { "title": "Ultra Rapide", "description": "Traitez des images en quelques secondes avec l'IA cote client." },
+      "quality": { "title": "Pixel Parfait", "description": "IA qui comprend les bords, les cheveux et les sujets complexes." },
+      "privacy": { "title": "Confidentialite d'Abord", "description": "Images traitees dans votre navigateur. Vos photos ne quittent jamais votre appareil." },
+      "formats": { "title": "Formats Multiples", "description": "Support JPEG, PNG et WebP. Telechargez en PNG transparent." },
+      "batch": { "title": "Traitement par Lots", "description": "Traitez plusieurs images a la fois avec notre plan Business." },
+      "api": { "title": "Acces API", "description": "Integrez la suppression d'arriere-plan dans vos propres applications." }
+    },
+    "testimonials": {
+      "title": "Plébiscite par des Milliers",
+      "subtitle": "Ce que disent nos utilisateurs",
+      "items": [
+        { "quote": "BgRemove me fait gagner des heures chaque semaine. La qualite est incroyable pour les photos de produits.", "author": "Sarah Chen", "role": "Proprietaire E-commerce" },
+        { "quote": "L'outil de suppression d'arriere-plan le plus rapide que j'ai utilise. Et ca fonctionne dans le navigateur!", "author": "Marcus Rodriguez", "role": "Designer Graphique" },
+        { "quote": "Nous avons migre toute notre equipe vers BgRemove. Le traitement par lots change tout.", "author": "Emily Watson", "role": "Directrice Marketing" }
+      ]
+    },
+    "cta": { "title": "Pret a Supprimer des Arriere-Plans?", "subtitle": "Commencez avec 5 credits gratuits. Aucune carte bancaire requise.", "button": "Commencer Gratuitement" }
+  },
+  "pricing": {
+    "title": "Tarification Simple et Transparente",
+    "subtitle": "Commencez gratuitement. Passez a superieur quand vous en avez besoin.",
+    "monthly": "/mois",
+    "credits": "credits/mois",
+    "unlimited": "Illimite",
+    "currentPlan": "Plan Actuel",
+    "upgrade": "Mettre a Niveau",
+    "getStarted": "Commencer",
+    "popular": "Le Plus Populaire",
+    "free": { "name": "Gratuit", "description": "Parfait pour essayer" },
+    "pro": { "name": "Pro", "description": "Pour les utilisateurs reguliers et les createurs" },
+    "business": { "name": "Business", "description": "Pour les professionnels et les equipes" },
+    "features": {
+      "basicRemoval": "Suppression basique d'arriere-plan",
+      "hdRemoval": "Suppression HD d'arriere-plan",
+      "watermark": "Resultats avec filigrane",
+      "noWatermark": "Sans filigrane",
+      "standardQuality": "Qualite standard",
+      "priorityProcessing": "Traitement prioritaire",
+      "pngDownload": "PNG avec transparence",
+      "batchProcessing": "Traitement par lots",
+      "apiAccess": "Acces API",
+      "prioritySupport": "Support prioritaire"
+    }
+  },
+  "dashboard": {
+    "title": "Supprimer l'Arriere-Plan",
+    "upload": { "title": "Deposez votre image ici", "subtitle": "ou cliquez pour parcourir", "formats": "Supporte JPEG, PNG, WebP jusqu'a 10Mo" },
+    "processing": "Traitement de votre image...",
+    "modelLoading": "Chargement du modele IA...",
+    "complete": "Arriere-plan supprime avec succes!",
+    "download": "Telecharger le Resultat",
+    "downloadPng": "Telecharger PNG",
+    "tryAnother": "Essayer une Autre Image",
+    "credits": { "remaining": "{count} credits restants", "none": "Plus de credits", "upgrade": "Mettez a niveau pour plus de credits", "unlimited": "Credits illimites" }
+  },
+  "billing": {
+    "title": "Facturation et Abonnement",
+    "currentPlan": "Plan Actuel",
+    "nextBilling": "Prochaine date de facturation",
+    "manageSub": "Gerer l'Abonnement",
+    "cancelSub": "Annuler l'Abonnement",
+    "changePlan": "Changer de Plan",
+    "noPlan": "Vous etes actuellement sur le plan Gratuit",
+    "upgradePrompt": "Passez a superieur pour debloquer plus de fonctionnalites"
+  },
+  "usage": {
+    "title": "Historique d'Utilisation",
+    "date": "Date",
+    "action": "Action",
+    "credits": "Credits Utilises",
+    "noUsage": "Pas encore d'historique d'utilisation",
+    "actions": { "bg_removal": "Suppression d'Arriere-Plan", "download": "Telechargement" }
+  },
+  "auth": {
+    "signInTitle": "Connectez-vous a votre compte",
+    "signUpTitle": "Creez votre compte",
+    "email": "Adresse e-mail",
+    "password": "Mot de passe",
+    "name": "Nom complet",
+    "continueWithGoogle": "Continuer avec Google",
+    "orContinueWith": "Ou continuez avec l'e-mail",
+    "noAccount": "Pas de compte?",
+    "hasAccount": "Deja un compte?",
+    "forgotPassword": "Mot de passe oublie?"
+  },
+  "consent": { "message": "Nous utilisons des cookies pour ameliorer votre experience et analyser le trafic.", "accept": "Accepter", "reject": "Refuser", "learnMore": "En Savoir Plus" },
+  "errors": {
+    "notFound": "Page non trouvee",
+    "notFoundDescription": "La page que vous recherchez n'existe pas ou a ete deplacee.",
+    "generic": "Une erreur s'est produite",
+    "genericDescription": "Une erreur inattendue s'est produite. Veuillez reessayer.",
+    "unauthorized": "Veuillez vous connecter pour continuer",
+    "noCredits": "Vous n'avez plus de credits. Mettez a niveau votre plan.",
+    "fileTooLarge": "Fichier trop volumineux. La taille maximale est de 10Mo.",
+    "invalidFileType": "Type de fichier invalide. Veuillez uploader JPEG, PNG ou WebP.",
+    "processingFailed": "La suppression d'arriere-plan a echoue. Veuillez reessayer.",
+    "rateLimited": "Trop de requetes. Veuillez patienter un moment."
+  },
+  "blog": { "title": "Blog", "subtitle": "Conseils, tutoriels et insights sur l'edition d'images et l'IA", "readMore": "Lire la suite", "backToBlog": "Retour au Blog", "publishedOn": "Publie le" },
+  "footer": { "product": "Produit", "company": "Entreprise", "legal": "Mentions Legales", "privacy": "Politique de Confidentialite", "terms": "Conditions d'Utilisation", "about": "A Propos", "contact": "Contact", "copyright": "Tous droits reserves." }
+}

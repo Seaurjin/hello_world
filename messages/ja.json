@@ -1,0 +1,130 @@
+{
+  "common": {
+    "appName": "BgRemove",
+    "tagline": "AI背景除去ツール",
+    "signIn": "サインイン",
+    "signUp": "新規登録",
+    "signOut": "サインアウト",
+    "dashboard": "ダッシュボード",
+    "pricing": "料金",
+    "blog": "ブログ",
+    "billing": "請求",
+    "usage": "使用履歴",
+    "loading": "読み込み中...",
+    "error": "エラーが発生しました",
+    "retry": "再試行",
+    "getStarted": "始める",
+    "learnMore": "詳細を見る",
+    "backToHome": "ホームに戻る"
+  },
+  "home": {
+    "hero": {
+      "title": "数秒で画像の背景を削除",
+      "subtitle": "驚異的な精度のAI背景除去。デザインスキル不要。",
+      "cta": "無料で始める",
+      "secondaryCta": "料金を見る"
+    },
+    "features": {
+      "title": "BgRemoveを選ぶ理由",
+      "subtitle": "最先端AIによるプロ品質の背景除去",
+      "speed": { "title": "超高速", "description": "クライアントサイドAIで数秒で処理。" },
+      "quality": { "title": "ピクセル精度", "description": "AIがエッジ、髪、複雑な被写体を理解してクリーンな結果を提供。" },
+      "privacy": { "title": "プライバシー重視", "description": "ブラウザで処理するため、写真はデバイスから離れません。" },
+      "formats": { "title": "複数フォーマット対応", "description": "JPEG、PNG、WebPに対応。透明PNGでダウンロード。" },
+      "batch": { "title": "バッチ処理", "description": "Businessプランで複数画像を一度に処理。" },
+      "api": { "title": "APIアクセス", "description": "独自アプリに背景除去を統合。" }
+    },
+    "testimonials": {
+      "title": "数千人に愛用",
+      "subtitle": "ユーザーの声",
+      "items": [
+        { "quote": "BgRemoveのおかげで毎週何時間も節約できています。商品写真の品質は驚異的です。", "author": "Sarah Chen", "role": "ECサイトオーナー" },
+        { "quote": "使った中で最速の背景除去ツール。しかもブラウザで動作します！", "author": "Marcus Rodriguez", "role": "グラフィックデザイナー" },
+        { "quote": "チーム全体をBgRemoveに切り替えました。バッチ処理は革命的です。", "author": "Emily Watson", "role": "マーケティングディレクター" }
+      ]
+    },
+    "cta": { "title": "背景除去を始めませんか？", "subtitle": "5クレジット無料から。クレジットカード不要。", "button": "今すぐ無料で始める" }
+  },
+  "pricing": {
+    "title": "シンプルで透明な料金",
+    "subtitle": "無料から始めて、必要に応じてアップグレード。",
+    "monthly": "/月",
+    "credits": "クレジット/月",
+    "unlimited": "無制限",
+    "currentPlan": "現在のプラン",
+    "upgrade": "アップグレード",
+    "getStarted": "始める",
+    "popular": "最も人気",
+    "free": { "name": "無料", "description": "お試しに最適" },
+    "pro": { "name": "Pro", "description": "定期ユーザーやクリエイターに" },
+    "business": { "name": "Business", "description": "プロフェッショナルやチームに" },
+    "features": {
+      "basicRemoval": "基本背景除去",
+      "hdRemoval": "HD背景除去",
+      "watermark": "透かし入り結果",
+      "noWatermark": "透かしなし",
+      "standardQuality": "標準品質",
+      "priorityProcessing": "優先処理",
+      "pngDownload": "透明PNG",
+      "batchProcessing": "バッチ処理",
+      "apiAccess": "APIアクセス",
+      "prioritySupport": "優先サポート"
+    }
+  },
+  "dashboard": {
+    "title": "背景を削除",
+    "upload": { "title": "画像をここにドロップ", "subtitle": "またはクリックして選択", "formats": "JPEG、PNG、WebP（最大10MB）対応" },
+    "processing": "画像を処理中...",
+    "modelLoading": "AIモデルを読み込み中...",
+    "complete": "背景の除去が完了しました！",
+    "download": "結果をダウンロード",
+    "downloadPng": "PNGをダウンロード",
+    "tryAnother": "別の画像を試す",
+    "credits": { "remaining": "残り{count}クレジット", "none": "クレジットなし", "upgrade": "クレジットを増やすにはアップグレード", "unlimited": "無制限クレジット" }
+  },
+  "billing": {
+    "title": "請求とサブスクリプション",
+    "currentPlan": "現在のプラン",
+    "nextBilling": "次回請求日",
+    "manageSub": "サブスクリプション管理",
+    "cancelSub": "サブスクリプション解約",
+    "changePlan": "プラン変更",
+    "noPlan": "現在無料プランをご利用中です",
+    "upgradePrompt": "より多くの機能とクレジットのためにアップグレード"
+  },
+  "usage": {
+    "title": "使用履歴",
+    "date": "日付",
+    "action": "アクション",
+    "credits": "使用クレジット",
+    "noUsage": "まだ使用履歴がありません",
+    "actions": { "bg_removal": "背景除去", "download": "ダウンロード" }
+  },
+  "auth": {
+    "signInTitle": "アカウントにサインイン",
+    "signUpTitle": "アカウントを作成",
+    "email": "メールアドレス",
+    "password": "パスワード",
+    "name": "フルネーム",
+    "continueWithGoogle": "Googleで続ける",
+    "orContinueWith": "またはメールで続ける",
+    "noAccount": "アカウントをお持ちでない方は？",
+    "hasAccount": "すでにアカウントをお持ちの方は？",
+    "forgotPassword": "パスワードをお忘れですか？"
+  },
+  "consent": { "message": "サービス向上とトラフィック分析のためにCookieを使用しています。", "accept": "同意する", "reject": "拒否する", "learnMore": "詳細" },
+  "errors": {
+    "notFound": "ページが見つかりません",
+    "notFoundDescription": "お探しのページは存在しないか、移動されました。",
+    "generic": "エラーが発生しました",
+    "genericDescription": "予期しないエラーが発生しました。もう一度お試しください。",
+    "unauthorized": "続行するにはサインインしてください",
+    "noCredits": "クレジットが不足しています。プランをアップグレードしてください。",
+    "fileTooLarge": "ファイルが大きすぎます。最大サイズは10MBです。",
+    "invalidFileType": "無効なファイル形式です。JPEG、PNG、WebPをアップロードしてください。",
+    "processingFailed": "背景除去に失敗しました。もう一度お試しください。",
+    "rateLimited": "リクエストが多すぎます。しばらくお待ちください。"
+  },
+  "blog": { "title": "ブログ", "subtitle": "画像編集とAIに関するヒント、チュートリアル、インサイト", "readMore": "続きを読む", "backToBlog": "ブログに戻る", "publishedOn": "公開日" },
+  "footer": { "product": "製品", "company": "会社", "legal": "法的情報", "privacy": "プライバシーポリシー", "terms": "利用規約", "about": "会社概要", "contact": "お問い合わせ", "copyright": "全著作権所有。" }
+}

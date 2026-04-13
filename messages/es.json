@@ -1,0 +1,205 @@
+{
+  "common": {
+    "appName": "BgRemove",
+    "tagline": "Eliminación de Fondos con IA",
+    "signIn": "Iniciar Sesión",
+    "signUp": "Registrarse",
+    "signOut": "Cerrar Sesión",
+    "dashboard": "Panel",
+    "pricing": "Precios",
+    "blog": "Blog",
+    "billing": "Facturación",
+    "usage": "Historial de Uso",
+    "loading": "Cargando...",
+    "error": "Algo salió mal",
+    "retry": "Intentar de Nuevo",
+    "getStarted": "Comenzar",
+    "learnMore": "Más Información",
+    "backToHome": "Volver al Inicio"
+  },
+  "home": {
+    "hero": {
+      "title": "Elimina Fondos de Imágenes en Segundos",
+      "subtitle": "Eliminación de fondos con IA con una precisión impresionante. No se necesitan habilidades de diseño.",
+      "cta": "Comienza Gratis",
+      "secondaryCta": "Ver Precios"
+    },
+    "features": {
+      "title": "¿Por Qué Elegir BgRemove?",
+      "subtitle": "Eliminación de fondos de nivel profesional impulsada por IA de vanguardia",
+      "speed": {
+        "title": "Ultrarrápido",
+        "description": "Procesa imágenes en segundos con IA del lado del cliente. Sin esperas por subidas al servidor."
+      },
+      "quality": {
+        "title": "Perfección de Píxeles",
+        "description": "IA que entiende bordes, cabello y sujetos complejos para resultados limpios."
+      },
+      "privacy": {
+        "title": "Privacidad Primero",
+        "description": "Las imágenes se procesan en tu navegador. Tus fotos nunca salen de tu dispositivo."
+      },
+      "formats": {
+        "title": "Múltiples Formatos",
+        "description": "Compatible con JPEG, PNG y WebP. Descarga los resultados como PNG transparente."
+      },
+      "batch": {
+        "title": "Procesamiento por Lotes",
+        "description": "Procesa múltiples imágenes a la vez con nuestro plan Business."
+      },
+      "api": {
+        "title": "Acceso a la API",
+        "description": "Integra la eliminación de fondos en tus propias aplicaciones con nuestra API."
+      }
+    },
+    "testimonials": {
+      "title": "Amado por Miles",
+      "subtitle": "Mira lo que dicen nuestros usuarios",
+      "items": [
+        {
+          "quote": "BgRemove me ahorra horas cada semana. La calidad es increíble para fotos de productos.",
+          "author": "Sarah Chen",
+          "role": "Propietaria de Comercio Electrónico"
+        },
+        {
+          "quote": "La herramienta de eliminación de fondos más rápida que he usado. ¡Y funciona directamente en el navegador!",
+          "author": "Marcus Rodriguez",
+          "role": "Diseñador Gráfico"
+        },
+        {
+          "quote": "Cambiamos a todo nuestro equipo a BgRemove. El procesamiento por lotes es revolucionario.",
+          "author": "Emily Watson",
+          "role": "Directora de Marketing"
+        }
+      ]
+    },
+    "cta": {
+      "title": "¿Listo para Eliminar Fondos?",
+      "subtitle": "Comienza con 5 créditos gratis. No se requiere tarjeta de crédito.",
+      "button": "Comienza Gratis Hoy"
+    }
+  },
+  "pricing": {
+    "title": "Precios Simples y Transparentes",
+    "subtitle": "Comienza gratis. Mejora cuando necesites más.",
+    "monthly": "/mes",
+    "credits": "créditos/mes",
+    "unlimited": "Ilimitado",
+    "currentPlan": "Plan Actual",
+    "upgrade": "Mejorar",
+    "getStarted": "Comenzar",
+    "popular": "Más Popular",
+    "free": {
+      "name": "Gratis",
+      "description": "Perfecto para probarlo"
+    },
+    "pro": {
+      "name": "Pro",
+      "description": "Para usuarios habituales y creadores"
+    },
+    "business": {
+      "name": "Business",
+      "description": "Para profesionales y equipos"
+    },
+    "features": {
+      "basicRemoval": "Eliminación básica de fondos",
+      "hdRemoval": "Eliminación de fondos en HD",
+      "watermark": "Resultados con marca de agua",
+      "noWatermark": "Sin marca de agua",
+      "standardQuality": "Calidad de salida estándar",
+      "priorityProcessing": "Procesamiento prioritario",
+      "pngDownload": "PNG con transparencia",
+      "batchProcessing": "Procesamiento por lotes",
+      "apiAccess": "Acceso a la API",
+      "prioritySupport": "Soporte prioritario"
+    }
+  },
+  "dashboard": {
+    "title": "Eliminar Fondo",
+    "upload": {
+      "title": "Arrastra tu imagen aquí",
+      "subtitle": "o haz clic para buscar",
+      "formats": "Compatible con JPEG, PNG, WebP hasta 10MB"
+    },
+    "processing": "Procesando tu imagen...",
+    "modelLoading": "Cargando modelo de IA...",
+    "complete": "¡Fondo eliminado exitosamente!",
+    "download": "Descargar Resultado",
+    "downloadPng": "Descargar PNG",
+    "tryAnother": "Probar Otra Imagen",
+    "credits": {
+      "remaining": "{count} créditos restantes",
+      "none": "No quedan créditos",
+      "upgrade": "Mejora tu plan para más créditos",
+      "unlimited": "Créditos ilimitados"
+    }
+  },
+  "billing": {
+    "title": "Facturación y Suscripción",
+    "currentPlan": "Plan Actual",
+    "nextBilling": "Próxima fecha de facturación",
+    "manageSub": "Gestionar Suscripción",
+    "cancelSub": "Cancelar Suscripción",
+    "changePlan": "Cambiar Plan",
+    "noPlan": "Actualmente estás en el plan Gratis",
+    "upgradePrompt": "Mejora tu plan para desbloquear más funciones y créditos"
+  },
+  "usage": {
+    "title": "Historial de Uso",
+    "date": "Fecha",
+    "action": "Acción",
+    "credits": "Créditos Usados",
+    "noUsage": "Aún no hay historial de uso",
+    "actions": {
+      "bg_removal": "Eliminación de Fondo",
+      "download": "Descarga"
+    }
+  },
+  "auth": {
+    "signInTitle": "Inicia sesión en tu cuenta",
+    "signUpTitle": "Crea tu cuenta",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "name": "Nombre completo",
+    "continueWithGoogle": "Continuar con Google",
+    "orContinueWith": "O continuar con correo electrónico",
+    "noAccount": "¿No tienes una cuenta?",
+    "hasAccount": "¿Ya tienes una cuenta?",
+    "forgotPassword": "¿Olvidaste tu contraseña?"
+  },
+  "consent": {
+    "message": "Usamos cookies para mejorar tu experiencia y analizar el tráfico del sitio.",
+    "accept": "Aceptar",
+    "reject": "Rechazar",
+    "learnMore": "Más Información"
+  },
+  "errors": {
+    "notFound": "Página no encontrada",
+    "notFoundDescription": "La página que buscas no existe o ha sido movida.",
+    "generic": "Algo salió mal",
+    "genericDescription": "Ocurrió un error inesperado. Por favor, inténtalo de nuevo.",
+    "unauthorized": "Por favor, inicia sesión para continuar",
+    "noCredits": "Te has quedado sin créditos. Mejora tu plan para obtener más.",
+    "fileTooLarge": "El archivo es demasiado grande. El tamaño máximo es 10MB.",
+    "invalidFileType": "Tipo de archivo no válido. Por favor, sube JPEG, PNG o WebP.",
+    "processingFailed": "La eliminación de fondo falló. Por favor, inténtalo de nuevo.",
+    "rateLimited": "Demasiadas solicitudes. Por favor, espera un momento."
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Consejos, tutoriales e información sobre edición de imágenes e IA",
+    "readMore": "Leer más",
+    "backToBlog": "Volver al Blog",
+    "publishedOn": "Publicado el"
+  },
+  "footer": {
+    "product": "Producto",
+    "company": "Empresa",
+    "legal": "Legal",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos de Servicio",
+    "about": "Acerca de",
+    "contact": "Contacto",
+    "copyright": "Todos los derechos reservados."
+  }
+}

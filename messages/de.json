@@ -1,0 +1,130 @@
+{
+  "common": {
+    "appName": "BgRemove",
+    "tagline": "KI-gestutzte Hintergrundentfernung",
+    "signIn": "Anmelden",
+    "signUp": "Registrieren",
+    "signOut": "Abmelden",
+    "dashboard": "Dashboard",
+    "pricing": "Preise",
+    "blog": "Blog",
+    "billing": "Abrechnung",
+    "usage": "Nutzungsverlauf",
+    "loading": "Laden...",
+    "error": "Etwas ist schiefgelaufen",
+    "retry": "Erneut versuchen",
+    "getStarted": "Loslegen",
+    "learnMore": "Mehr erfahren",
+    "backToHome": "Zuruck zur Startseite"
+  },
+  "home": {
+    "hero": {
+      "title": "Bildhintergrunde in Sekunden entfernen",
+      "subtitle": "KI-gestutzte Hintergrundentfernung mit beeindruckender Prazision. Keine Designkenntnisse erforderlich.",
+      "cta": "Kostenlos starten",
+      "secondaryCta": "Preise ansehen"
+    },
+    "features": {
+      "title": "Warum BgRemove wahlen?",
+      "subtitle": "Professionelle Hintergrundentfernung mit modernster KI",
+      "speed": { "title": "Blitzschnell", "description": "Bilder in Sekunden mit clientseitiger KI verarbeiten." },
+      "quality": { "title": "Pixelgenau", "description": "KI versteht Kanten, Haare und komplexe Motive fur saubere Ergebnisse." },
+      "privacy": { "title": "Datenschutz zuerst", "description": "Bilder werden in Ihrem Browser verarbeitet. Ihre Fotos verlassen nie Ihr Gerat." },
+      "formats": { "title": "Mehrere Formate", "description": "Unterstutzung fur JPEG, PNG und WebP. Download als transparentes PNG." },
+      "batch": { "title": "Stapelverarbeitung", "description": "Mehrere Bilder gleichzeitig mit unserem Business-Plan verarbeiten." },
+      "api": { "title": "API-Zugang", "description": "Hintergrundentfernung in Ihre eigenen Apps integrieren." }
+    },
+    "testimonials": {
+      "title": "Von Tausenden geliebt",
+      "subtitle": "Was unsere Nutzer sagen",
+      "items": [
+        { "quote": "BgRemove spart mir jede Woche Stunden. Die Qualitat fur Produktfotos ist unglaublich.", "author": "Sarah Chen", "role": "E-Commerce-Inhaberin" },
+        { "quote": "Das schnellste Hintergrundentfernung-Tool, das ich je verwendet habe. Und es funktioniert direkt im Browser!", "author": "Marcus Rodriguez", "role": "Grafikdesigner" },
+        { "quote": "Wir haben unser gesamtes Team auf BgRemove umgestellt. Die Stapelverarbeitung ist bahnbrechend.", "author": "Emily Watson", "role": "Marketingleiterin" }
+      ]
+    },
+    "cta": { "title": "Bereit, Hintergrunde zu entfernen?", "subtitle": "Beginnen Sie mit 5 kostenlosen Credits. Keine Kreditkarte erforderlich.", "button": "Heute kostenlos starten" }
+  },
+  "pricing": {
+    "title": "Einfache, transparente Preise",
+    "subtitle": "Kostenlos starten. Upgraden wenn Sie mehr brauchen.",
+    "monthly": "/Monat",
+    "credits": "Credits/Monat",
+    "unlimited": "Unbegrenzt",
+    "currentPlan": "Aktueller Plan",
+    "upgrade": "Upgraden",
+    "getStarted": "Loslegen",
+    "popular": "Am beliebtesten",
+    "free": { "name": "Kostenlos", "description": "Perfekt zum Ausprobieren" },
+    "pro": { "name": "Pro", "description": "Fur regelmasige Nutzer und Kreative" },
+    "business": { "name": "Business", "description": "Fur Profis und Teams" },
+    "features": {
+      "basicRemoval": "Einfache Hintergrundentfernung",
+      "hdRemoval": "HD-Hintergrundentfernung",
+      "watermark": "Ergebnisse mit Wasserzeichen",
+      "noWatermark": "Kein Wasserzeichen",
+      "standardQuality": "Standardqualitat",
+      "priorityProcessing": "Vorrangige Verarbeitung",
+      "pngDownload": "PNG mit Transparenz",
+      "batchProcessing": "Stapelverarbeitung",
+      "apiAccess": "API-Zugang",
+      "prioritySupport": "Prioritats-Support"
+    }
+  },
+  "dashboard": {
+    "title": "Hintergrund entfernen",
+    "upload": { "title": "Bild hier ablegen", "subtitle": "oder zum Durchsuchen klicken", "formats": "Unterstutzt JPEG, PNG, WebP bis 10MB" },
+    "processing": "Ihr Bild wird verarbeitet...",
+    "modelLoading": "KI-Modell wird geladen...",
+    "complete": "Hintergrund erfolgreich entfernt!",
+    "download": "Ergebnis herunterladen",
+    "downloadPng": "PNG herunterladen",
+    "tryAnother": "Anderes Bild versuchen",
+    "credits": { "remaining": "{count} Credits ubrig", "none": "Keine Credits mehr", "upgrade": "Upgraden fur mehr Credits", "unlimited": "Unbegrenzte Credits" }
+  },
+  "billing": {
+    "title": "Abrechnung und Abonnement",
+    "currentPlan": "Aktueller Plan",
+    "nextBilling": "Nachstes Abrechnungsdatum",
+    "manageSub": "Abonnement verwalten",
+    "cancelSub": "Abonnement kundigen",
+    "changePlan": "Plan andern",
+    "noPlan": "Sie nutzen derzeit den kostenlosen Plan",
+    "upgradePrompt": "Upgraden Sie fur mehr Funktionen und Credits"
+  },
+  "usage": {
+    "title": "Nutzungsverlauf",
+    "date": "Datum",
+    "action": "Aktion",
+    "credits": "Verwendete Credits",
+    "noUsage": "Noch kein Nutzungsverlauf",
+    "actions": { "bg_removal": "Hintergrundentfernung", "download": "Download" }
+  },
+  "auth": {
+    "signInTitle": "In Ihr Konto einloggen",
+    "signUpTitle": "Konto erstellen",
+    "email": "E-Mail-Adresse",
+    "password": "Passwort",
+    "name": "Vollstandiger Name",
+    "continueWithGoogle": "Mit Google fortfahren",
+    "orContinueWith": "Oder mit E-Mail fortfahren",
+    "noAccount": "Noch kein Konto?",
+    "hasAccount": "Bereits ein Konto?",
+    "forgotPassword": "Passwort vergessen?"
+  },
+  "consent": { "message": "Wir verwenden Cookies, um Ihre Erfahrung zu verbessern und den Datenverkehr zu analysieren.", "accept": "Akzeptieren", "reject": "Ablehnen", "learnMore": "Mehr erfahren" },
+  "errors": {
+    "notFound": "Seite nicht gefunden",
+    "notFoundDescription": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+    "generic": "Etwas ist schiefgelaufen",
+    "genericDescription": "Ein unerwarteter Fehler ist aufgetreten. Bitte versuchen Sie es erneut.",
+    "unauthorized": "Bitte melden Sie sich an um fortzufahren",
+    "noCredits": "Sie haben keine Credits mehr. Upgraden Sie Ihren Plan.",
+    "fileTooLarge": "Datei zu gro. Maximale Groe ist 10MB.",
+    "invalidFileType": "Ungultiger Dateityp. Bitte JPEG, PNG oder WebP hochladen.",
+    "processingFailed": "Hintergrundentfernung fehlgeschlagen. Bitte versuchen Sie es erneut.",
+    "rateLimited": "Zu viele Anfragen. Bitte warten Sie einen Moment."
+  },
+  "blog": { "title": "Blog", "subtitle": "Tipps, Tutorials und Einblicke zur Bildbearbeitung und KI", "readMore": "Mehr lesen", "backToBlog": "Zuruck zum Blog", "publishedOn": "Veroffentlicht am" },
+  "footer": { "product": "Produkt", "company": "Unternehmen", "legal": "Rechtliches", "privacy": "Datenschutz", "terms": "Nutzungsbedingungen", "about": "Uber uns", "contact": "Kontakt", "copyright": "Alle Rechte vorbehalten." }
+}
