@@ -34,7 +34,7 @@ export default async function LocaleLayout({
 
   return (
     <html lang={locale} dir={dir} suppressHydrationWarning>
-      <body>
+      <body className="antialiased min-h-screen flex flex-col">
         <SessionProvider session={session}>
           <NextIntlClientProvider messages={messages}>
             <AnalyticsProvider>
